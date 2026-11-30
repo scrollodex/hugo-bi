@@ -286,12 +286,17 @@ locations:
       country_code: US
       region: TX
       comment: Texas
+    - id: 103
+      display: US-UT (Utah)
+      country_code: US
+      region: UT
+      comment: (Utah)
     - id: 39
       display: US-VA (Virginia)
       country_code: US
       region: VA
       comment: Virginia
-    - id: 103
+    - id: 104
       display: US-VT (Vermont)
       country_code: US
       region: VT
@@ -301,7 +306,7 @@ locations:
       country_code: US
       region: WA
       comment: Washington
-    - id: 104
+    - id: 105
       display: US-WA (Washington State)
       country_code: US
       region: WA
@@ -6285,28 +6290,28 @@ entries:
       fields:
         title: Gloria Brame - Psychotherapists - Unlicensed from US-All
         id: 249
-        salutation: ""
+        salutation: Dr.
         first_name: Gloria
         last_name: Brame
         credentials: ""
-        job_title: PhD
+        job_title: Clinical sexologist and sex therapist
         company: ""
-        short_desc: ACS Board-certified sexologist; Ph.D. In human sexuality, concentration in BDSM
-        phone: 706-788-3446
-        address: ""
-        email: drgloriabrame@gmail.com
+        short_desc: 'Credentials: PhD, Human Sexuality, Institute for Advanced Study of Human Sexuality (2000); board-certified clinical sexologist; Diplomate, American Board of Sexology; Emerita Professional, AASECT'
+        phone: (706) 426-1554
+        address: Athens, Georgia (online sessions only)
+        email: gloria@gloriabrame.com
         email2: ""
-        website: http://gloriabrame.com
+        website: https://gloriabrame.com/
         website2: ""
         fees: See website for fees
-        description: Distance counseling (SKYPE or phone) for adults (only). I work with couples, individuals, and leather/poly families, across the spectrum of sex issues, from basic function (ED/inorgasmia) to complex or unconventional problems and fetishes. Specialty in consensual adult kink and fetish sex.
+        description: Board-certified clinical sexologist and sex therapist in private practice since 2001. I help adults with BDSM, kink, and fetish questions, psychogenic erectile dysfunction and vaginismus, sexual dysfunction rooted in trauma, and psychological conflicts about sex. Sessions are confidential, in an encrypted room on Zoom, or by phone.
         categories: Psychotherapists - Unlicensed
         location: US-All (Nationwide)
         locations:
             - US-All (Nationwide)
         countries: US
         regions: All
-        last_update: "2025-08-17"
+        last_update: "2026-11-22"
     - path: 251_dk-green
       fields:
         title: DK Green - Psychotherapists - Unlicensed from UK-All
@@ -8606,36 +8611,6 @@ entries:
             - US-TX (Texas)
         countries: US
         regions: TX
-        last_update: "2025-08-17"
-    - path: 339_josh-buss
-      fields:
-        title: Josh Buss - Psychotherapists - Licensed from US-OK
-        id: 339
-        salutation: ""
-        first_name: Josh
-        last_name: Buss
-        credentials: ""
-        job_title: Counselor
-        company: ""
-        short_desc: |-
-            Buss Counseling
-
-
-            M.Ed. in Professional Counseling from Oklahoma City University; Licensed Professional Counselor in Oklahoma; License #7799
-        phone: 405-406-6643
-        address: 1700 NW 17th St., Suite 100, Oklahoma City, OK, 73106, USA
-        email: josh@busscounseling.com
-        email2: ""
-        website: https://www.busscounseling.com/lgbtq-affirming-counseling
-        website2: ""
-        fees: My fee is $120 for individuals and $160 for couples. I accept some insurance, please call for details.
-        description: Affirmation is crucial when we are working toward the life that we want to live. This is especially important in a culture that is still too often rejecting of LGBTQIA+ people. My training includes supervision focused on working in an affirming way with LGBTQIA+ people and I am committed to an ongoing process of understanding the unique needs of those whose sexuality and/or gender identity does not conform to "mainstream" society. I am a member of the National Coalition for Sexual Freedom (NCSF) and adhere to the World Professional Association for Transgender Health (WPATH) Standards of Care and the American Counseling Association (ACA) Competencies for Counseling LGBTQ+ Individuals. I provide individual and couple counseling to adults age 18 and over. I work with clients experiencing depression, anxiety, grief, trauma, gender dysphoria, life transitions, relationship concerns, sexual intimacy concerns, career concerns, academic concerns, behavioral concerns, low self-esteem, sleep problems, substance use, self-harm, personality disorders.
-        categories: Psychotherapists - Licensed
-        location: US-OK (Oklahoma)
-        locations:
-            - US-OK (Oklahoma)
-        countries: US
-        regions: OK
         last_update: "2025-08-17"
     - path: 340_rachel-jones
       fields:
@@ -12816,15 +12791,20 @@ entries:
         email2: ""
         website: https://www.laurafoxx.com/
         website2: ""
-        fees: Please contact me for fee information
-        description: Creative Arts and Music Therapist, Ketamine-Assisted Psychotherapy (KAP) Provider, in-person sessions in NYC and virtual sessions in NY.
+        fees: $175 full fee with reduced rate available, In-network with select plans. Please contact for more info.
+        description: |-
+            I'm a queer psychotherapist with 13+ years of experience in various healing settings. I incorporate a blend of modalities beyond talk therapy including AF-EMDR, mindfulness, somatics, creative arts processing, and ketamine therapy (KAP) for those interested. I enjoy helping clients process and heal from difficult life experiences, develop deeper self-understanding, and create new patterns with agency and purpose.
+
+            I specialize working with queer, trans/nb, neurodiverse, kink/poly/sw, and creative clients.
+
+            In-person in NYC and virtual sessions in NY.
         categories: Psychotherapists - Licensed
         location: US-NY (New York)
         locations:
             - US-NY (New York)
         countries: US
         regions: NY
-        last_update: "2025-08-17"
+        last_update: "2026-11-25"
     - path: 827_sara-beth-clayton_heartspace-therapy
       fields:
         title: Sara Beth Clayton MHC-LP - Psychotherapists - Licensed from US-NY
@@ -13257,4 +13237,154 @@ entries:
         countries: US
         regions: NY
         last_update: "2026-08-11"
+    - path: 842_kae-peterman
+      fields:
+        title: Kae Peterman LMSW, MPH (they/them) - Psychotherapists - Licensed from US-NJ
+        id: 842
+        salutation: ""
+        first_name: 'Kae '
+        last_name: Peterman
+        credentials: LMSW, MPH (they/them)
+        job_title: 'Psychotherapist '
+        company: ""
+        short_desc: "Education: Masters of Social Work and Masters of Public Health from New York University; Bachelor of the Arts in English and Classics with a minor in Biology from Rutgers University\n\nLicensure: \n\nLMSW in NY License Number: 132292\n\nLSW in NJ License Number: 44SL07497600"
+        phone: (732) 216-4021
+        address: 110 Lafayette St Suite 501 NY, NY 10013
+        email: therapy@kaepeterman.com
+        email2: ""
+        website: http://kaepeterman.com/
+        website2: ""
+        fees: Tiered sliding scaled therapy from $50-200, out of network
+        description: "While I see people of all identities, I specialize in seeing youth and adults at the intersection of LGBTQ+, neurodivergent, and disabled experiences, including those in the kink and poly communities. My therapeutic approach is client-centered, trauma-informed, and collaborative, working to find approaches that work best for you. As a queer, trans, and auDHD clinician, my work is grounded in the principles of disability justice and anti-oppressive frameworks that center your bodily autonomy and personal agency.\n\nIn my practice, I often pull from ACT, parts work, narrative therapy, and existential therapy. I have a deep knowledge of executive functioning, neurodivergent cognition, and sensory processing that I often use to help clients understand experiences and support needs. \n\nI offer appointments for individuals and couples in-person and virtually. Masks are available. For clients who are non-speaking or prefer other modes of communication, Alternative or Augmented Communication (AAC) options are available."
+        categories: Psychotherapists - Licensed
+        location: US-NJ (New Jersey)
+        locations:
+            - US-NJ (New Jersey)
+            - US-NY (New York)
+        countries: US
+        regions: NJ
+        last_update: "2026-09-17"
+    - path: 843_sam-ardito
+      fields:
+        title: Sam Ardito - Psychotherapists - Licensed from US-NY
+        id: 843
+        salutation: ""
+        first_name: 'Sam '
+        last_name: Ardito
+        credentials: ""
+        job_title: clinical mental health counseling intern
+        company: ""
+        short_desc: 'I am a clinical mental health counseling intern under Dana Savage. I have a Masters in Applied Psychology and I am working towards my masters in Mental Health Counseling. My NPI # is 1154246023 and my supervisor''s NPI # is 1790625234.'
+        phone: (917) 994-0462
+        address: 122 West 26th street, suite 1200, New York, NY, 10001, United States
+        email: Samanthaarditowork@gmail.com
+        email2: ""
+        website: https://www.psychotherapywithdana.com/
+        website2: ""
+        fees: I primarily work with adults and I have sliding scale slots available ranging from $35-$125.
+        description: I am an advanced clinical intern practicing mental health counseling under the supervision of Dana Savage. I am a master's student at St. Francis College where I also teach undergraduate introduction to psychology. Driven by curiosity and unconditional positive regard, I am dedicated to creating a safe, nonjudgmental space for individual and group counseling. My work is trauma-informed and identity-inclusive, grounded in the principles of positive psychology and narrative therapy to support you on your path forward. I view therapy as a vital form of ongoing healthcare–not just for problem-solving, but as a proactive investment in living a fulfilling life. Together, we will explore internal dynamics, transform self-destructive attitudes or shame, and uncover the strengths that help you rewrite your story. Though growth can sometimes be uncomfortable, you will never be alone in your pursuit of self-actualization. My goal is to help you define and achieve your vision for the future, so that every time we speak, you feel supported, capable, and genuinely excited for what lies ahead. Outside of sessions, you can find me learning about nordic ruins, the occult, tarot, and astrology
+        categories: Psychotherapists - Licensed
+        location: US-NY (New York)
+        locations:
+            - US-NY (New York)
+        countries: US
+        regions: NY
+        last_update: "2026-09-17"
+    - path: 844_dana-savage
+      fields:
+        title: Dana Savage MA, LMHC-D - Psychotherapists - Licensed from US-NY
+        id: 844
+        salutation: ""
+        first_name: 'Dana '
+        last_name: Savage
+        credentials: MA, LMHC-D
+        job_title: 'psychotherapist '
+        company: ""
+        short_desc: 'NPI #1790625234; LMHC-D #017032'
+        phone: ‪(929) 265-0341
+        address: 122 West 26th Street, Suite 1200, New York, NY 10001 United States of America
+        email: danasavagelmhc@gmail.com
+        email2: ""
+        website: http://psychotherapywithdana.com/
+        website2: ""
+        fees: My full fee for individual therapy is $250 and my full fee for couples therapy is $375. I operate using the green bottle sliding scale approach.
+        description: |-
+            I work with high-achievers, LGBTQ+ adults, creatives, and neurodivergent individuals facing complex life, identity, or relationship challenges. My clients often feel stuck in recurring cycles and want more than passive listening. My approach is active, relational, and intentionally confrontational. Rather than simply validating, I join your worldview to offer paradoxical feedback and challenge ingrained patterns. Therapy with me can be uncomfortable and disruptive, but it is deeply meaningful—designed to wake you up so you can see yourself clearly and move differently in the world. My work is queer, kink, and poly affirming.
+
+            I work with couples who feel failed by past relationship therapy, as well as partners seeking short-term discernment work or sex therapy. With individuals, I provide direct, targeted support for adults navigating complex relational patterns, major life transitions, compulsive behaviors—helping you break old cycles and move forward with clarity.
+
+            If you're ready to address anxiety, burnout, trauma, or identity shifts, you don't have to navigate it alone. Whether you’re working through ADHD, OCD, attachment wounds, or sexual well-being, I offer an active, collaborative space to help you break old patterns and build a path forward. Reach out today to take the next step together.
+        categories: Psychotherapists - Licensed
+        location: US-NY (New York)
+        locations:
+            - US-NY (New York)
+        countries: US
+        regions: NY
+        last_update: "2026-10-01"
+    - path: 845_jd-carlston_red-thread-labs-llc
+      fields:
+        title: JD Carlston - Psychotherapists - Unlicensed from US-UT
+        id: 845
+        salutation: ""
+        first_name: JD
+        last_name: Carlston
+        credentials: ""
+        job_title: Transpersonal Coach trained in The Destination Method
+        company: Red Thread Labs, LLC
+        short_desc: ""
+        phone: (801) 477-0497
+        address: Virtual sessions. In person sessions available in Draper, Utah
+        email: jd@red-thread-labs.com
+        email2: ""
+        website: https://red-thread-labs.com/
+        website2: ""
+        fees: Free half hour consultation with 2-hour sessions offered on a sliding scale. Full price is listed on the website. Resolution within 1-4 sessions.
+        description: |-
+            Transpersonal Coaching and Consultations
+
+            Specializing in nervous system attunement, life re-architecture, and rebuilding after major life transitions like breakups and divorce.
+
+            Resolving painful memories, emotional enmeshment, grief, and trauma
+
+            Language: English
+
+            Population: adults of any age, gender, or persuasion
+        categories: Psychotherapists - Unlicensed
+        location: US-UT (Utah)
+        locations:
+            - US-UT (Utah)
+        countries: US
+        regions: UT
+        last_update: "2026-10-01"
+    - path: 846_petra-vega_the-gender-sexuality-therapy-center
+      fields:
+        title: Petra Vega LMSW - Psychotherapists - Licensed from US-NY
+        id: 846
+        salutation: ""
+        first_name: 'Petra '
+        last_name: Vega
+        credentials: LMSW
+        job_title: Therapist
+        company: The Gender & Sexuality Therapy Center
+        short_desc: |-
+            - NPI: 1124754858
+            - License: 101291 (exp. 05/2029)
+            - Licensed Master Social Worker (LMSW), New York, NY, July 2017
+            - Silberman School of Social Work at Hunter College, Master's of Social Work (MSW) with a concentration in community organizing, May 2015
+            - SUNY New Paltz, Bachelor's of Arts (BA) in Women's, Gender & Sexuality Studies, May 2013
+        phone: (646) 797-4340
+        address: 850 7th Avenue Suite 1106, New York, NY 10019, USA
+        email: reception@gstherapycenter.com
+        email2: ""
+        website: http://www.gstherapycenter.com/therapists
+        website2: ""
+        fees: My rates are $200 for individual sessions, and $225 for couples.  I offer sliding scale sessions starting at $125.  I am in network with Aetna, Aetna Student Health, Healthfirst, Northwell Direct, and The Pratt Institute SHIP Plan.
+        description: "I have experience working with individuals navigating:\n- Relational dynamic issues: romantic and platonic; serious partnerships and situationships; couples; polycules\n- Gender & sexuality\n- Complex trauma\n- Self-esteem\n- Anxiety\n- Shame\n- Family systems & conflict\n- Body image\n- Cultural & Systemic Oppression (White supremacy, Capitalism, Patriarchy, Ableism)\n- Racial & cultural identity \n- Burnout\n- Codependency\n- Complex PTSD\n- Infidelity\n- Spirituality - tarot and astrology\n\nI have a focus on working with adults who are:\n- LGBTQ+ \n- Black, Indigenous, and People of Color (BIPOC); People of the Global Majority\n- Autistic & ADHD\n- Nonmonogamy/polyamory\n- Eldest daughters\n- Immigrant & first generation\n\nI am a native Spanish speaker."
+        categories: Psychotherapists - Licensed
+        location: US-NY (New York)
+        locations:
+            - US-NY (New York)
+        countries: US
+        regions: NY
+        last_update: "2026-10-22"
 
