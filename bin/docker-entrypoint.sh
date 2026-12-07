@@ -36,6 +36,11 @@ function cgroup_report() {
 
 function run_dyngo() {
   echo '========== DYNGO =========='
+    # We could just run: dyngo "$@"
+    # ...but that wouldn't allow us to collect diagnostics when it crashes. Therefore, here's
+    # a ton of code to catch failures and report problems.  We added this when we suspected
+    # huge was using more memory than our VM was allocated.... which turned out to be true.
+    
     # This shell is PID 1. Run dyngo as a child (rather than exec) so we can
     # log how it exits and which signals the platform sends us.
     cgroup_report
