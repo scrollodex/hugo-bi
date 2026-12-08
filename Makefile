@@ -6,8 +6,8 @@ all: build
 # hugo v0.165.0+extended+withdeploy darwin/arm64 BuildDate=2026-08-12T14:26:28Z VendorInfo=Homebrew
 HUGO=/opt/homebrew/bin/hugo
 
-# Delete any airtable data:
-clean: cleanairtable
+# Delete any airtable data and the generated CSS cache:
+clean: cleanairtable cleancache
 
 # Generate files locally:
 gen: build generate
@@ -34,7 +34,7 @@ build:
 populate: build
 	@[ "${AIRTABLE_APIKEY}" ] || ( echo ">> var AIRTABLE_APIKEY is not set"; exit 1 )
 	@[ "${AIRTABLE_BASE_ID}" ] || ( echo ">> var AIRTABLE_BASE_ID is not set"; exit 1 )
-	docker run --rm \
+	docker run --rm --platform linux/amd64 \
 		-e AIRTABLE_APIKEY=${AIRTABLE_APIKEY} \
 		-e AIRTABLE_BASE_ID=${AIRTABLE_BASE_ID} \
 		-v $$(pwd):/data \
@@ -44,14 +44,14 @@ populate: build
 # Generate pages using the local files.
 .PHONY: generate
 generate:
-	docker run --rm \
+	docker run --rm --platform linux/amd64 \
 		-v $$(pwd):/data \
 		-it $(APPNAME) generate
 
 # Show the hugo version in the container.
 .PHONY: version
 version:
-	docker run --rm \
+	docker run --rm --platform linux/amd64 \
 		-v $$(pwd):/data \
 		-it $(APPNAME) version
 
@@ -76,6 +76,11 @@ dyngo:
 cleanairtable:
 	rm -rf content/entry public/entry
 	cat </dev/null >data/entries.yaml
+
+# Remove hugo's generated resource (CSS) cache. "make generate" rebuilds it.
+.PHONY: cleancache
+cleancache:
+	rm -rf resources/_gen
 
 # Update repo with latest airtable data
 update: cleanairtable populate generate

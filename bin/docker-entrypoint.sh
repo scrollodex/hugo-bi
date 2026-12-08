@@ -74,7 +74,10 @@ function run_version() {
 
 function run_generate() {
   echo '========== GENERATE =========='
-    hugo "$@"
+    # /data is the host checkout, whose resources/_gen is not the image's
+    # prebuilt CSS cache. Allow hugo to (re)generate it here; the "always"
+    # setting from the Dockerfile is only for the memory-limited server.
+    HUGO_BUILD_USERESOURCECACHEWHEN=fallback hugo "$@"
 }
 
 # Initialize and validate globals
