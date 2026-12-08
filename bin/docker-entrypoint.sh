@@ -26,9 +26,39 @@ function prep() {
   mkdir -p content/entry
 }
 
+function cgroup_report() {
+  # Debugging "exited with code: 128": record memory limit/peak and OOM counters.
+  for f in memory.max memory.current memory.peak memory.events; do
+    [ -r /sys/fs/cgroup/$f ] && echo "ENTRYPOINT: $f: $(tr '\n' ' ' < /sys/fs/cgroup/$f)"
+  done
+  return 0
+}
+
 function run_dyngo() {
   echo '========== DYNGO =========='
-    dyngo "$@"
+    # We could just run: dyngo "$@"
+    # ...but that wouldn't allow us to collect diagnostics when it crashes. Therefore, here's
+    # a ton of code to catch failures and report problems.  We added this when we suspected
+    # huge was using more memory than our VM was allocated.... which turned out to be true.
+    
+    # This shell is PID 1. Run dyngo as a child (rather than exec) so we can
+    # log how it exits and which signals the platform sends us.
+    cgroup_report
+    dyngo "$@" &
+    child=$!
+    trap 'echo "ENTRYPOINT: got SIGTERM, forwarding to dyngo ($child)"; cgroup_report; kill -TERM $child 2>/dev/null' TERM
+    trap 'echo "ENTRYPOINT: got SIGINT, forwarding to dyngo ($child)"; kill -INT $child 2>/dev/null' INT
+    set +e
+    while : ; do
+      wait $child
+      rc=$?
+      # wait also returns (rc>128) when a trap fires; keep waiting if dyngo lives.
+      kill -0 $child 2>/dev/null || break
+    done
+    set -e
+    echo "ENTRYPOINT: dyngo exited rc=$rc (rc>128 means killed by signal $((rc-128)); 9=SIGKILL, often OOM)"
+    cgroup_report
+    exit $rc
     # dyngo >> public/buildlog.txt
 }
 

@@ -39,6 +39,17 @@ ENV PATH="/usr/local/go/bin:${PATH}"
 
 WORKDIR /hugo-bi
 
+# Generate the CSS once, at image build time, with this image's own hugo
+# (so the cache keys match), and make the runtime builds reuse it instead of
+# running PostCSS. PostCSS runs under node, which adds ~180MiB during each
+# build, and the 512MiB container gets killed ("exited with code: 128").
+# If the cache were missing, hugo would fail rather than serve stale CSS.
+RUN rm -rf resources/_gen \
+     && hugo --noTimes --quiet -d /tmp/cssgen \
+     && rm -rf /tmp/cssgen \
+     && ls resources/_gen/assets/scss/pg/default/
+ENV HUGO_BUILD_USERESOURCECACHEWHEN=always
+
 #RUN npm i
 
 # TODO(tlim): Figure out how to vendor all dependencies to speed up
